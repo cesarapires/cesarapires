@@ -5,9 +5,9 @@
 <img src="https://wakatime.com/badge/user/ae5fe591-dfa5-4f29-b40e-77ff567db247.svg" alt="Total time coded since Jan 21 2022" />
 </a>
 
-👋 Muito prazer, meu nome é César, tenho 25 anos e sou Engenheiro de Software no Asaas e Graduando em Sistemas de Informação pela Universidade Federal de Lavras, aqui há um pouco mais sobre mim, vem me conhecer!! 
+👋 Muito prazer, meu nome é César, tenho 27 anos e sou Engenheiro de Software no Asaas e Graduando em Sistemas de Informação pela Universidade Federal de Lavras, aqui há um pouco mais sobre mim, vem me conhecer!! 
 
-🚀 Com mais de 4 anos de experiência no desenvolvimento de software, sou um desenvolvedor fullstack apaixonado por desenvolvimento, infraestrutura e qualidade de software. Ao longo da minha jornada, participei ativamente de diversos projetos, nos quais utilizei uma ampla gama de tecnologias.
+🚀 Com mais de 6 anos de experiência no desenvolvimento de software, sou um desenvolvedor fullstack apaixonado por desenvolvimento, infraestrutura e qualidade de software. Ao longo da minha jornada, participei ativamente de diversos projetos, nos quais utilizei uma ampla gama de tecnologias.
 
 🛠 Ao longo da minha carreira, adquiri sólida experiência em Node.JS, React.JS, HTML, CSS, JavaScript, Git Flow, Typescript, TypeORM, Json Web Token, Scrum, Jest.js, PostgreSQL, Linux, MongoDB, MySQL além do meu envolvimento com tecnologias como DataDog, AWS Cloud, Docker, Kubernetes, Grafana, ArgoCD, GitHubActions, Kafka, SQS, estrutura Serverless e Micros serviços, linguagens de programação como Python, Java, PHP.
 
